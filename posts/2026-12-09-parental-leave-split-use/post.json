@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-09-parental-leave-split-use",
+  "topic": "육아휴직은 나누어 쓸 수 있다 (분할 사용 횟수)",
+  "target_stage": "임신 중기~출산 후",
+  "hook_type": "통념뒤집기",
+  "format": "webtoon",
+  "template": "f-webtoon",
+  "base_date": "2026-12-07",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "휴직 계획 세우다 멈칫",
+      "title": "휴직은 한 번에\n몰아 써야 하죠?",
+      "highlight": "몰아 써야",
+      "sub": "이팔공과 D의 생각이 달랐어요. 정답은 중간 장면에",
+      "scene": "Ipalgong sits on the sofa with a laptop and a calendar beside her, tilting her head in doubt.",
+      "image": "images/panel-01.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D sits on the sofa with a mug and speaks casually to Ipalgong.",
+      "caption": "휴직 얘기를 하던 저녁",
+      "dialogue": [
+        {
+          "text": "D: 휴직은 한 번에 쓰는 거 아냐?",
+          "pos": "tl"
+        },
+        {
+          "text": "나도 그런 줄 알았는데...",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-02.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong writes a long line on a wall calendar with a marker while D, her husband (short dark hair, navy sweater, a man), stands beside her and watches.",
+      "caption": "한 번에 쭉 쓰면 복직이 멀어요",
+      "dialogue": [
+        {
+          "text": "그럼 복직은 한참 뒤네.",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 우리 계획 다시 볼까?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-03.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong looks at her phone and freezes while Ipalgong's husband D leans in.",
+      "caption": "폰으로 확인하던 중",
+      "dialogue": [
+        {
+          "text": "D: 왜 그래?",
+          "pos": "tl"
+        },
+        {
+          "text": "잠깐, 나눠 쓰면...?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-04.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong and Ipalgong's husband D point at the phone together with surprised smiles.",
+      "caption": "정답은 이거였어요",
+      "dialogue": [
+        {
+          "text": "나눠서 쓸 수 있대!",
+          "pos": "tl"
+        }
+      ],
+      "info": "육아휴직은 최대 4번(3회 분할)에 나눠 쓸 수 있어요",
+      "highlight": "4번",
+      "image": "images/panel-05.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong draws several separate blocks on a wall calendar with a marker.",
+      "caption": "합계는 정해져 있어요",
+      "dialogue": [
+        {
+          "text": "D: 나눠 써도 전체 기간은 같네.",
+          "pos": "tr"
+        }
+      ],
+      "info": "자녀 1명당 1년, 부모 모두 3개월 이상 쓰면 1년 6개월까지예요",
+      "highlight": "1년 6개월",
+      "image": "images/panel-06.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong takes notes at the table with a laptop open and a thoughtful face.",
+      "caption": "회사와 급여도 확인해요",
+      "dialogue": [
+        {
+          "text": "회사 규정이랑 급여는 따로 봐야겠어요.",
+          "pos": "tl"
+        }
+      ],
+      "info": "급여는 고용24나 관할 고용센터에 신청해요",
+      "highlight": "고용센터",
+      "image": "images/panel-07.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong proudly shows a calendar with several marked blocks to Ipalgong's husband D, who nods warmly.",
+      "caption": "이팔공의 한마디",
+      "dialogue": [
+        {
+          "text": "선택지가 있다는 게 든든하네요!",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 우리 쪽 일정에 맞춰 보자.",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-08.png"
+    },
+    {
+      "type": "closing",
+      "title": "휴직, 어느 쪽이 끌리세요?",
+      "body": "한 번에 vs 나눠서, 편하게 남겨 주세요. 예비아빠에게 보내 같이 달력 봐요 ↓",
+      "image": "images/panel-01.png"
+    }
+  ],
+  "caption": "휴직은 한 번에 몰아 써야 하죠? 🗓\n\n이팔공과 D도 같은 생각이었다가 깜짝 놀랐어요.\n\n✔ 육아휴직은 최대 4번(3회 분할)에 나눠 쓸 수 있어요\n✔ 자녀 1명당 1년, 부모 모두 3개월 이상 쓰면 1년 6개월까지예요\n✔ 급여는 고용24나 관할 고용센터에 신청해요\n✔ 회사 인사 규정도 함께 확인해요\n\n휴직 계획 세우는 친구가 떠올랐다면 '너 휴직 나눠 쓸 수 있는 거 알아?' 하고 보내주세요.\n남편한테도 언급해주세요 👇\n\n한 번에 vs 나눠서, 어느 쪽이 끌리세요? 댓글로 알려 주세요.\n\n저장해두고 필요할 때 꺼내 보세요.\n※ 2026-12-07 기준 · 회사 규정과 공식 안내(고용노동부)에서 최신 내용을 확인하세요.",
+  "hashtags": [
+    "#육아휴직",
+    "#육아휴직분할",
+    "#임신중기",
+    "#워킹맘",
+    "#육아휴직급여",
+    "#출산휴가",
+    "#임산부",
+    "#출산준비",
+    "#정부지원",
+    "#예비맘",
+    "#예비아빠",
+    "#육아툰"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 5,
+      "text": "육아휴직은 3회에 한정하여 나누어 사용할 수 있다(4번에 나눠 사용, 2025.2.23. 시행 개정)",
+      "value": "4번"
+    },
+    {
+      "id": "c2",
+      "card": 6,
+      "text": "육아휴직 기간은 1년 이내, 부모가 같은 자녀에 대해 각각 3개월 이상 사용하면 6개월 추가(1년 6개월)",
+      "value": "1년 6개월"
+    },
+    {
+      "id": "c3",
+      "card": 7,
+      "text": "육아휴직 급여는 고용24(온라인) 또는 거주지·사업장 관할 고용센터(방문·우편)에 신청한다",
+      "value": "고용센터"
+    }
+  ],
+  "status": "rendered",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "FIXED",
+        "before": "육아휴직은 2회까지 나누어 쓸 수 있어요",
+        "after": "육아휴직은 최대 4번(3회 분할)에 나눠 쓸 수 있어요",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286255&efYd=20261127",
+        "source_quote": "제19조의4(육아휴직과 육아기 근로시간 단축의 사용형태) ① 근로자는 육아휴직을 3회에 한정하여 나누어 사용할 수 있다. (보조: 고용노동부 빠른상담 https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202503061054183450811 — \"2025.2.23. 개정법령이 시행 후 육아휴직 분할사용 횟수가 2→3회로 확대되었으며, 6개월 연장된 기간까지 포함하여 분할사용 가능한 횟수가 3회(네 개의 구간으로 나누어 사용 가능)가 됩니다.\")",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "FIXED",
+        "before": "휴직 기간은 자녀 1명당 1년 이내예요",
+        "after": "자녀 1명당 1년, 부모 모두 3개월 이상 쓰면 1년 6개월까지예요",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286255&efYd=20261127",
+        "source_quote": "② 육아휴직의 기간은 1년 이내로 한다. 다만, 다음 각 호의 어느 하나에 해당하는 근로자의 경우 6개월 이내에서 추가로 육아휴직을 사용할 수 있다. 1. 같은 자녀를 대상으로 부모가 모두 육아휴직을 각각 3개월 이상 사용한 경우의 부 또는 모",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "FIXED",
+        "before": "분할 사용 때 급여 신청 방법은 고용센터에 확인해요",
+        "after": "급여는 고용24나 관할 고용센터에 신청해요",
+        "source_url": "https://1350.moel.go.kr/rtmview.do?id=1000308449",
+        "source_quote": "육아휴직급여 신청 - 방문/우편 신청: 신청인의 거주지 또는 사업장 소재지를 관할하는 고용센터에 제출 ... - 온라인·모바일(고용24) 신청: 1회차부터 신청가능",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "남녀고용평등법 [시행 2026.11.27. 법률 제21700호] 본문 직접 확인. 분할 2회는 개정 전 값. 1년 이내 단정은 1년 6개월 연장 조건 누락이라 보완. 한부모·중증장애아동 부모도 연장 대상(카드엔 대표 조건만)."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}

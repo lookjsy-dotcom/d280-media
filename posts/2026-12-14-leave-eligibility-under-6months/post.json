@@ -1,0 +1,297 @@
+{
+  "id": "2026-12-14-leave-eligibility-under-6months",
+  "topic": "입사 6개월 안 됐어도 육아휴직 신청 가능한지, 휴직 자격과 급여 요건은 다르다",
+  "target_stage": "임신 초~중기 직장인",
+  "hook_type": "통념뒤집기",
+  "format": "webtoon",
+  "template": "f-webtoon",
+  "base_date": "2026-12-07",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "입사한 지 얼마 안 된 예비맘",
+      "title": "입사 6개월 전이면\n휴직 못 해요?",
+      "highlight": "6개월",
+      "sub": "이팔공이 찾아본 두 가지 조건, 결과는 끝 장면에",
+      "scene": "Ipalgong sits at a new office desk with a tidy name-less lanyard, hugging a folder and looking worried.",
+      "image": "images/panel-01.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong sits at her office desk with a hand on her lower belly and a thoughtful look.",
+      "caption": "입사한 지 얼마 안 됐는데 임신 소식이 왔어요",
+      "dialogue": [
+        {
+          "text": "휴직 이야기를 꺼내도 될까...",
+          "pos": "tl"
+        },
+        {
+          "text": "눈치가 보이네.",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-02.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D sits on the sofa with his phone and a worried tilted head while Ipalgong sits beside him.",
+      "caption": "D가 어디서 들은 이야기를 꺼내요",
+      "dialogue": [
+        {
+          "text": "D: 6개월 안 되면 휴직 못 한다던데?",
+          "pos": "tl"
+        },
+        {
+          "text": "정말? 그럼 어쩌지...",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-03.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong stares at her laptop at night with wide eyes and one hand over her mouth.",
+      "caption": "밤새 찾아보던 이팔공이 멈췄어요",
+      "dialogue": [
+        {
+          "text": "잠깐, 이 둘이 다른 얘기였어?",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 뭐가 다른데?",
+          "pos": "bl"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-04.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D leans over her shoulder with surprised round eyes, a notebook open on the table.",
+      "caption": "D는 갸우뚱했어요",
+      "dialogue": [
+        {
+          "text": "D: 같은 말 아니야?",
+          "pos": "tl"
+        },
+        {
+          "text": "조문이 따로래!",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-05.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong writes in a notebook while Ipalgong's husband D points at the laptop screen.",
+      "caption": "첫 번째는 휴직 자격이에요",
+      "dialogue": [
+        {
+          "text": "휴직은 법 조문을 보래!",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 어디에 나와?",
+          "pos": "bl"
+        }
+      ],
+      "info": "육아휴직 신청은 남녀고용평등법 제19조에 따라요",
+      "highlight": "제19조",
+      "image": "images/panel-06.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D reads the laptop screen carefully while Ipalgong holds a pen thoughtfully.",
+      "caption": "근속 기간 예외가 시행령에 있어요",
+      "dialogue": [
+        {
+          "text": "D: 입사 기간 제한이 있나?",
+          "pos": "tl"
+        },
+        {
+          "text": "휴직 시작 전날까지 6개월이 기준!",
+          "pos": "br"
+        }
+      ],
+      "info": "휴직 시작 전날까지 근속 6개월 미만이면 회사가 거부할 수 있어요",
+      "highlight": "6개월 미만",
+      "image": "images/panel-07.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D checks a wall calendar while Ipalgong notes the second condition in her notebook.",
+      "caption": "두 번째는 급여 조건이에요",
+      "dialogue": [
+        {
+          "text": "급여는 별개 조건이래.",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 이건 꼭 기억해두자.",
+          "pos": "bl"
+        }
+      ],
+      "info": "육아휴직 급여는 피보험 단위기간이 합산 180일 이상이어야 해요",
+      "highlight": "180일 이상",
+      "image": "images/panel-08.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong holds her phone to her ear while Ipalgong's husband D writes questions on a notepad, both smiling calmly.",
+      "caption": "내 경우는 직접 물어보기로 했어요",
+      "dialogue": [
+        {
+          "text": "인사팀과 1350에 확인할래!",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 같이 질문 적어보자.",
+          "pos": "bl"
+        }
+      ],
+      "info": "내 경우는 인사팀과 고용24, 1350에서 확인하세요",
+      "highlight": "1350",
+      "image": "images/panel-09.png"
+    },
+    {
+      "type": "closing",
+      "title": "휴직 자격과 급여 조건은 따로 봐요",
+      "body": "알고 있었다 vs 처음 알았다, 댓글로 알려주세요. 남편이나 예비 아빠에게도 보내주세요. 회사 사정과 개인 상황에 따라 달라질 수 있어요. 인사팀과 고용24에서 확인하세요.",
+      "image": "images/panel-01.png"
+    }
+  ],
+  "caption": "입사 6개월 안 됐는데 육아휴직 못 한다고?\n\n이직이나 신입 임신 불안, 이팔공이 확인 순서만 정리했어요.\n\n1. 육아휴직 신청은 남녀고용평등법 제19조에 따라요.\n2. 다만 휴직 시작 전날까지 같은 회사에서 계속 근로한 기간이 6개월 미만이면 회사가 육아휴직을 거부할 수 있어요(시행령 제10조). 기준은 신청일이 아니라 휴직 시작일이에요.\n3. 육아휴직 급여는 피보험 단위기간이 합산 180일 이상이어야 해요. 휴직 자격과 급여 조건은 따로 봐요.\n\n내 경우는 인사팀과 고용24, 고용노동부 상담센터 1350에서 확인하세요.\n\n알고 있었다 vs 처음 알았다, 댓글로 알려주세요. 남편에게도 보내주세요.\n\n저장해두고 필요할 때 꺼내 보세요. (2026-12-07 기준)",
+  "hashtags": [
+    "#임산부",
+    "#임신",
+    "#출산준비",
+    "#정부지원",
+    "#육아휴직",
+    "#육아정보",
+    "#예비맘",
+    "#직장인임산부",
+    "#임신중기",
+    "#D280",
+    "#육아휴직급여",
+    "#고용보험"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 1,
+      "text": "입사 6개월 미만이면 육아휴직을 못 한다는 통념 (실제: 휴직 시작 전날까지 근속 6개월 미만이면 사업주가 거부 가능, c3)",
+      "value": "6개월",
+      "source_hint": "https://www.law.go.kr"
+    },
+    {
+      "id": "c2",
+      "card": 3,
+      "text": "연출용 대사: 입사 6개월 안 되면 휴직 못 한다던데 (6개월은 c3 확인 대상 통념)",
+      "value": "6개월",
+      "source_hint": "https://www.law.go.kr"
+    },
+    {
+      "id": "c3",
+      "card": 7,
+      "text": "남녀고용평등법 시행령 제10조: 휴직개시예정일 전날까지 계속 근로한 기간이 6개월 미만인 근로자가 신청하면 사업주는 육아휴직을 허용하지 않을 수 있다",
+      "value": "6개월 미만",
+      "source_hint": "https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제19조"
+    },
+    {
+      "id": "c4",
+      "card": 6,
+      "text": "육아휴직 신청 근거는 남녀고용평등법 제19조",
+      "value": "제19조",
+      "source_hint": "https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제19조"
+    },
+    {
+      "id": "c5",
+      "card": 8,
+      "text": "육아휴직 급여는 육아휴직을 시작한 날 이전 피보험 단위기간이 합산하여 180일 이상이어야 한다",
+      "value": "180일",
+      "source_hint": "https://www.law.go.kr/법령/고용보험법/제70조"
+    },
+    {
+      "id": "c6",
+      "card": 9,
+      "text": "문의처는 회사 인사팀, 고용24, 고용노동부 고객상담센터 1350",
+      "value": "1350",
+      "source_hint": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/WII000001460"
+    }
+  ],
+  "status": "rendered",
+  "story_formula": "T2 (통념뒤집기, 남편 D)",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률시행령/제10조",
+        "source_quote": "법 제19조 제1항 단서에서 “대통령령으로 정하는 경우”란 육아휴직을 시작하려는 날(이하 “휴직개시예정일”이라 한다)의 전날까지 해당 사업에서 계속 근로한 기간이 6개월 미만인 근로자가 신청한 경우를 말한다.",
+        "checked_at": "2026-12-07",
+        "note": "표지 질문형 통념. 실제로는 '못 한다'가 아니라 '회사가 거부할 수 있다', 기준은 휴직 시작 전날"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률시행령/제10조",
+        "source_quote": "법 제19조 제1항 단서에서 “대통령령으로 정하는 경우”란 육아휴직을 시작하려는 날(이하 “휴직개시예정일”이라 한다)의 전날까지 해당 사업에서 계속 근로한 기간이 6개월 미만인 근로자가 신청한 경우를 말한다.",
+        "checked_at": "2026-12-07",
+        "note": "연출 대사(통념). 근거 c3와 동일"
+      },
+      {
+        "id": "c3",
+        "verdict": "FIXED",
+        "source_url": "https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률시행령/제10조",
+        "source_quote": "법 제19조 제1항 단서에서 “대통령령으로 정하는 경우”란 육아휴직을 시작하려는 날(이하 “휴직개시예정일”이라 한다)의 전날까지 해당 사업에서 계속 근로한 기간이 6개월 미만인 근로자가 신청한 경우를 말한다.",
+        "checked_at": "2026-12-07",
+        "before": {
+          "caption": "입사 기간만으로 막는 규정은 확인 대상이에요",
+          "dialogue2": "현행 조문부터 확인하자.",
+          "info": "입사 6개월 미만이어도 휴직 신청을 막지 않는다고 안내돼요"
+        },
+        "after": {
+          "caption": "근속 기간 예외가 시행령에 있어요",
+          "dialogue2": "휴직 시작 전날까지 6개월이 기준!",
+          "info": "휴직 시작 전날까지 근속 6개월 미만이면 회사가 거부할 수 있어요"
+        },
+        "note": "원문 '6개월 미만이어도 막지 않는다'는 현행 시행령(2026.11.27. 시행)과 반대 — 사업주 거부 가능 예외로 정정. 캡션 2번도 함께 수정"
+      },
+      {
+        "id": "c4",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제19조",
+        "source_quote": "사업주는 임신 중인 여성 근로자가 모성을 보호하려는 경우, ... 휴직(이하 “육아휴직”이라 한다)을 신청하는 경우에는 이를 허용하여야 한다. 다만, 대통령령 으로 정하는 경우에는 그러하지 아니하다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c5",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/고용보험법/제70조",
+        "source_quote": "육아휴직을 시작한 날 이전에 제41조 에 따른 피보험 단위기간이 합산하여 180일 이상인 피보험자에게 육아휴직 급여를 지급한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c6",
+        "verdict": "OK",
+        "source_url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systId=SI00000398",
+        "source_quote": "고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "핵심 주장 정정: 남녀고용평등법 제19조①단서+시행령 제10조에 따라 휴직개시예정일 전날까지 계속근로 6개월 미만이면 사업주가 육아휴직을 허용하지 않을 수 있음(법령 본문 law.go.kr 직접 확인, 시행령 [시행 2026.11.27.]). '휴직 자격 vs 급여 요건(180일) 별개' 구조는 유지."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}

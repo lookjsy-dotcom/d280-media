@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-10-leave-health-insurance-reduction",
+  "topic": "육아휴직 중 건강보험료 경감 여부와 신청 확인",
+  "target_stage": "임신 중기~출산 후",
+  "hook_type": "손실회피",
+  "format": "webtoon",
+  "template": "f-webtoon",
+  "base_date": "2026-12-07",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "휴직 월급 계산하다가",
+      "title": "월급 줄면\n건보료는 그대로?",
+      "highlight": "건보료",
+      "sub": "월급만 계산하던 이팔공이 놓친 칸. 정답은 중간 장면에",
+      "scene": "Ipalgong sits at a desk with a calculator and a notebook, frowning at her notes.",
+      "image": "images/panel-01.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong sits at the table with a calculator, adding up numbers in a notebook.",
+      "caption": "휴직 월급을 계산하던 밤",
+      "dialogue": [
+        {
+          "text": "월급이 줄어도 이 정도면...",
+          "pos": "tl"
+        },
+        {
+          "text": "버틸 수 있겠죠?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-02.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D sits next to Ipalgong and looks at her notebook kindly.",
+      "caption": "D가 슬쩍 물어봐요",
+      "dialogue": [
+        {
+          "text": "D: 보험료도 같이 줄어드나?",
+          "pos": "tl"
+        },
+        {
+          "text": "그건 안 적었네...",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-03.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong picks up her phone and stares at it while Ipalgong's husband D leans in.",
+      "caption": "검색해 보다가",
+      "dialogue": [
+        {
+          "text": "D: 뭐라고 나와?",
+          "pos": "tl"
+        },
+        {
+          "text": "잠깐, 이 한 줄 뭐지...?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-04.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong and Ipalgong's husband D point at the phone together with surprised faces.",
+      "caption": "정답은 이거였어요",
+      "dialogue": [
+        {
+          "text": "줄어드는 거였네요!",
+          "pos": "tl"
+        }
+      ],
+      "info": "육아휴직자는 받는 보수와 관계없이 건보료 경감 대상이에요",
+      "highlight": "경감 대상",
+      "image": "images/panel-05.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong looks at a paper form on the table with a pen in her hand.",
+      "caption": "저절로 되는지는 확인해요",
+      "dialogue": [
+        {
+          "text": "D: 알아서 줄어드는 건가?",
+          "pos": "tr"
+        }
+      ],
+      "info": "회사가 휴직 14일 안에 공단에 고지유예를 신청해요",
+      "highlight": "14일",
+      "image": "images/panel-06.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong makes a phone call at the table while D holds a notepad.",
+      "caption": "어디에 물어볼까요",
+      "dialogue": [
+        {
+          "text": "인사팀이랑 공단에 물어볼게요.",
+          "pos": "tl"
+        }
+      ],
+      "info": "회사 인사팀이나 건강보험공단에 확인해요",
+      "highlight": "건강보험공단",
+      "image": "images/panel-07.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong smiles and closes her notebook while Ipalgong's husband D gives a warm thumbs up.",
+      "caption": "이팔공의 한마디",
+      "dialogue": [
+        {
+          "text": "고정비도 미리 챙겨야죠!",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 가계부 같이 고쳐 보자.",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-08.png"
+    },
+    {
+      "type": "closing",
+      "title": "휴직 고정비, 제일 큰 걱정은?",
+      "body": "보험료 vs 대출, 편하게 남겨 주세요. 예비아빠에게 보내 같이 가계부 봐요 ↓",
+      "image": "images/panel-01.png"
+    }
+  ],
+  "caption": "월급 줄면 건보료는 그대로일까? 💸\n\n휴직 월급만 계산하던 이팔공이 놓친 칸이 있었어요.\n\n✔ 육아휴직자는 받는 보수와 관계없이 건보료 경감 대상이에요\n✔ 회사가 휴직 14일 안에 공단에 고지유예를 신청해요\n✔ 회사 인사팀이나 건강보험공단에 확인해요\n✔ 미뤄진(경감된) 보험료는 복직 후 보수에서 내요\n\n휴직 준비하는 친구가 떠올랐다면 '너 휴직 중 보험료 알아봤어?' 하고 보내주세요.\n남편한테도 언급해주세요 👇\n\n휴직 고정비 걱정은 보험료 vs 대출? 댓글로 알려 주세요.\n\n저장해두고 필요할 때 꺼내 보세요.\n※ 2026-12-07 기준 · 국민건강보험공단 등 공식 안내에서 최신 내용을 확인하세요.",
+  "hashtags": [
+    "#육아휴직",
+    "#건강보험료",
+    "#휴직중보험료",
+    "#임신중기",
+    "#워킹맘",
+    "#가계부",
+    "#임산부",
+    "#출산준비",
+    "#정부지원",
+    "#예비맘",
+    "#예비아빠",
+    "#육아툰"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 5,
+      "text": "육아휴직자는 휴직기간 중 받은 보수와 관계없이 휴직 전월 보수월액 기준 보험료와 하한액 기준 보험료의 차액만큼 보험료를 경감받는다(보험료 경감고시 제8조 단서)",
+      "value": "경감 대상"
+    },
+    {
+      "id": "c2",
+      "card": 6,
+      "text": "사용자(회사)는 휴직 사유가 발생한 날부터 14일 이내에 휴직자등 직장가입자 보험료 납입고지 유예 신청서를 공단에 제출한다",
+      "value": "14일"
+    },
+    {
+      "id": "c3",
+      "card": 7,
+      "text": "보험료 경감·고지유예 문의처는 회사 인사팀(신청 주체인 사용자)·국민건강보험공단이다",
+      "value": "건강보험공단"
+    },
+    {
+      "id": "c4",
+      "card": 0,
+      "text": "납입고지가 유예된 보수월액보험료는 사유가 없어진 후(복직 후) 보수에서 공제해 납부한다(캡션)",
+      "value": "복직 후"
+    }
+  ],
+  "status": "rendered",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "FIXED",
+        "before": "휴직 중 보수가 없으면 건강보험료 경감 대상일 수 있어요",
+        "after": "육아휴직자는 받는 보수와 관계없이 건보료 경감 대상이에요",
+        "source_url": "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=1400",
+        "source_quote": "다만, 육아휴직자는 휴직기간 중 사업장에서 지급받은 보수와 관계없이 휴직전월 정산 전 보수월액을 기준으로 산정한 보수월액보험료와 법 제69조제6항에 따른 직장가입자의 보수월액보험료 하한 금액을 적용하여 산정한 보수월액보험료와의 차액만큼을 경감한다.<개정 2018. 12. 31.>",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "FIXED",
+        "before": "경감 신청이 필요한지는 먼저 확인해요",
+        "after": "회사가 휴직 14일 안에 공단에 고지유예를 신청해요",
+        "source_url": "https://www.nhis.or.kr/lm/lmxsrv/law/joHistoryContent.do?SEQ=29&SEQ_CONTENTS=3153846&DATE_START=20260325&DATE_END=20260325",
+        "source_quote": "① 사용자는 법 제79조제5항에 따라 휴직이나 그 밖의 사유로 보수의 전부 또는 일부가 지급되지 아니하는 직장가입자(이하 \"휴직자등\"이라 한다)의 보수월액보험료에 대한 납입고지를 유예받으려면 휴직 등의 사유가 발생한 날부터 14일 이내에 별지 제30호서식의 휴직자등 직장가입자 보험료 납입고지 유예 신청서를 공단에 제출해야 한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "OK",
+        "source_url": "https://www.nhis.or.kr/lm/lmxsrv/law/joHistoryContent.do?SEQ=29&SEQ_CONTENTS=3153846&DATE_START=20260325&DATE_END=20260325",
+        "source_quote": "사용자는 ... 휴직자등 직장가입자 보험료 납입고지 유예 신청서를 공단에 제출해야 한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "OK",
+        "source_url": "https://www.nhis.or.kr/lm/lmxsrv/law/joHistoryContent.do?SEQ=29&SEQ_CONTENTS=3153846&DATE_START=20260325&DATE_END=20260325",
+        "source_quote": "⑥ 사용자는 제4항에 따라 납입고지가 유예된 보수월액보험료를 그 사유가 없어진 후 보수가 지급되는 최초의 달의 보수에서 공제하여 납부해야 한다.",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "보험료 경감고시(보건복지부고시 제2025-221호) 제8조 단서 — 2019.1.1. 이후 육아휴직자는 하한액 수준까지 차액 경감. 일반 휴직(50% 경감)과 구분. 소득월액보험료는 휴직자 경감 미적용(nhis wbmab0401). 경감은 휴직 중 '안 내는 것'이 아니라 고지유예 후 복직 뒤 정산이므로 캡션에 c4 추가."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}

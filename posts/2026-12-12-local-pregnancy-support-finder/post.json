@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-12-local-pregnancy-support-finder",
+  "topic": "내 지역 임산부 지원, 한곳에서 찾는 법",
+  "target_stage": "임신 중기",
+  "hook_type": "통념뒤집기",
+  "format": "magazine",
+  "template": "g-kmag",
+  "only_kinds": [
+    "carousel"
+  ],
+  "base_date": "2026-12-07",
+  "theme": "sky",
+  "photo_style": "still",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "저장해두고 보세요",
+      "title": "내 지역 임산부 지원,\n여기서 찾으세요",
+      "highlight": "여기서 찾으세요",
+      "sub": "내가 사는 곳 혜택, 한곳에서 찾는 순서 알려드려요. 나도 해당될까요?",
+      "image": "images/01.png"
+    },
+    {
+      "type": "point",
+      "no": 1,
+      "title": "지원은 지역마다 달라요",
+      "highlight": "지역마다 달라요",
+      "body": "임산부 지원은 시·군·구마다 사업과 조건이 달라요. 옆 동네에서 받은 혜택이 우리 동네엔 없을 수도 있어요.",
+      "tip": "예산이 부족해 지급이 다음 해로 넘어간 사업도 있어요.",
+      "image": "images/02.png"
+    },
+    {
+      "type": "point",
+      "no": 2,
+      "title": "먼저 복지로에서 검색해요",
+      "highlight": "복지로",
+      "body": "복지로의 지자체 복지서비스에서 사는 지역을 고르고 임신·출산 관련 서비스를 찾아보세요. 화면 구성은 바뀔 수 있어요.",
+      "tip": "검색이 어렵다면 임신, 출산 같은 단어로 찾아보세요.",
+      "image": "images/03.png"
+    },
+    {
+      "type": "point",
+      "no": 3,
+      "title": "내 시·군·구 공고를 확인해요",
+      "highlight": "시·군·구 공고",
+      "body": "시·군·구 홈페이지의 공고에서 신청 기간과 대상을 확인해요. 거주 기간 등 조건은 지역마다 다를 수 있어요.",
+      "tip": "헷갈리면 보건소에 전화로 물어보는 게 가장 빨라요.",
+      "image": "images/04.png"
+    },
+    {
+      "type": "list",
+      "title": "오늘 저장해둘 세 가지",
+      "items": [
+        "사는 시·군·구 이름",
+        "복지로 검색 결과 화면",
+        "보건소 문의처"
+      ],
+      "tip": "이 세 가지만 저장해두면 공고가 올라왔을 때 바로 찾아볼 수 있어요.",
+      "highlight": "보건소 문의처",
+      "image": "images/05.png"
+    },
+    {
+      "type": "closing",
+      "title": "어느 지역에 사세요?",
+      "body": "사는 지역 한 줄만 댓글로 남겨주세요. 같은 지역 예비맘이 보고 있을지도 몰라요 ↓",
+      "image": "images/06.png"
+    }
+  ],
+  "caption": "내 지역 임산부 지원, 여기서 찾으세요.\n카페·인스타 뒤지지 말고 한곳에서 찾아봐요.\n\n임산부 지원은 시·군·구마다 달라서, 찾는 순서를 정해두면 편해요.\n\n✔ 지원 사업과 조건은 지역마다 달라요\n✔ 복지로 지자체 복지서비스에서 먼저 검색해요\n✔ 내 시·군·구 홈페이지 공고에서 신청 기간·대상 확인\n✔ 헷갈리면 보건소에 문의해요\n✔ 예산 부족으로 지급이 다음 해로 넘어간 사업도 있어요\n\n임신한 친구가 떠올랐다면 '너네 동네 지원 찾아봤어?' 하고 보내주세요.\n\n💌 아무 댓글 남겨주시면 시기별 체크리스트 DM으로 보내드려요\n\n남편한테도 언급해주세요 👇\n\n※ 2026-12-07 기준 · 복지로와 각 시·군·구 공식 안내에서 최신 내용 확인",
+  "hashtags": [
+    "#임산부",
+    "#임신",
+    "#출산준비",
+    "#정부지원",
+    "#예비맘",
+    "#임신중기",
+    "#육아정보",
+    "#육아꿀팁",
+    "#출산",
+    "#임산부정보",
+    "#초보맘",
+    "#출산혜택"
+  ],
+  "cover_image_prompt": "Vertical 4:5 photorealistic film photograph, cool sky-blue and cream toned Korean living room by a large winter window, soft overcast daylight, subtle fine film grain, muted low-contrast color, same person's hands in a light gray cardigan sleeve only, no face, same wooden desk with a plain mug. A hand holds a smartphone with a defocused blank screen next to a stack of loosely scattered plain unmarked cards, the other hand rubbing a tired temple, a faint sense of too much scrolling. No readable text, no letters, no numbers, no logos, no brands, no baby socks, no gauze, no blank-paper arrangement.",
+  "claims": [
+    {
+      "id": "c1",
+      "card": 2,
+      "text": "임산부 지원 사업과 조건은 시·군·구마다 다름(지역별 상이)",
+      "value": "지역마다 다름",
+      "source_hint": "https://news.seoul.go.kr/welfare/?p=507392"
+    },
+    {
+      "id": "c2",
+      "card": 2,
+      "text": "예산이 부족해 지급이 다음 해로 넘어간 지원 사업도 있음",
+      "value": "예산 부족으로 다음 해 지급",
+      "source_hint": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006719"
+    },
+    {
+      "id": "c3",
+      "card": 3,
+      "text": "복지로(bokjiro.go.kr)의 지자체 복지서비스에서 지역을 선택해 임신·출산 관련 서비스를 검색할 수 있음",
+      "value": "복지로 지자체복지서비스 검색",
+      "source_hint": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52005M.do"
+    },
+    {
+      "id": "c4",
+      "card": 4,
+      "text": "시·군·구 홈페이지 공고에서 신청 기간·대상을 확인할 수 있고 거주 기간 등 조건은 지역마다 다를 수 있음",
+      "value": "시·군·구 공고, 거주 요건 지역별 상이",
+      "source_hint": "https://www.gccity.go.kr/dept/contents.do?mId=0212020400"
+    },
+    {
+      "id": "c5",
+      "card": 4,
+      "text": "지원 사업 문의는 관할 보건소에서 할 수 있음",
+      "value": "보건소 문의",
+      "source_hint": "https://news.seoul.go.kr/welfare/?p=507392"
+    }
+  ],
+  "status": "rendered",
+  "photo_set": "codex-one-session",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "OK",
+        "source_url": "https://news.seoul.go.kr/welfare/?p=507392",
+        "source_quote": "자치구별 제공 서비스가 다를 수 있어, 자치구 보건소로 사전 문의 후 이용",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006719",
+        "source_quote": "* 전년도 신청자 : 셋째아 이상 가정으로 전년도에 신청하였으나 예산 부족으로 지급하지 못한 경우 또는 전년도 12월 출생아인 경우",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "OK",
+        "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52005M.do",
+        "source_quote": "서비스 목록 필터: 생애주기 '임신 · 출산', 지역 '시/도'·'시/군/구', 탭 '지자체' (2026-12-07 화면 확인)",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "OK",
+        "source_url": "https://www.gccity.go.kr/dept/contents.do?mId=0212020400",
+        "source_quote": "주민등록상 3개월 이상 과천시 거주 … / 출산·입양 전 6개월 이상 거주",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c5",
+        "verdict": "OK",
+        "source_url": "https://news.seoul.go.kr/welfare/?p=507392",
+        "source_quote": "자치구 보건소로 사전 문의 후 이용",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "재작성본 재검. c1·c3·c4·c5는 2026-12-07 1차 검사 근거 재사용. c2는 복지로 전북 '세째아 육아용품 지원사업'(WLF00006719) 상세 원문으로 확인: 전년도 예산 부족으로 미지급된 가정을 다음 해 지원 대상에 포함. 이전 c6·c7(연말 마감 주장)은 원고에서 삭제됨. 카드·캡션에 숫자 없음, 숨은 주장 추가 없음."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}

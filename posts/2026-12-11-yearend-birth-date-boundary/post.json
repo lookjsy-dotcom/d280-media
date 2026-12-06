@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-11-yearend-birth-date-boundary",
+  "topic": "12월 31일 출산 vs 1월 1일 출산, 연말정산 귀속연도 기준",
+  "target_stage": "임신 후기~출산 직후",
+  "hook_type": "손실회피",
+  "format": "webtoon",
+  "template": "f-webtoon",
+  "base_date": "2026-12-07",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "예정일이 연말이라면",
+      "title": "연말 출산,\n공제 달라질까?",
+      "highlight": "공제",
+      "sub": "하루 차이가 신경 쓰인 부부. 정답은 중간 장면에",
+      "scene": "Ipalgong sits on the sofa holding a small desk calendar showing the end of the year, looking unsure.",
+      "image": "images/panel-01.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D sits at the table with a laptop, looking at tax pages with a puzzled face.",
+      "caption": "연말정산 준비하던 저녁",
+      "dialogue": [
+        {
+          "text": "D: 예정일이 12월 말인데...",
+          "pos": "tl"
+        },
+        {
+          "text": "1월 1일 넘기면 손해야?",
+          "pos": "tr"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-02.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong sits across from Ipalgong's husband D with a mug, tilting her head.",
+      "caption": "이팔공은 고개를 갸웃",
+      "dialogue": [
+        {
+          "text": "그게 맞아? 날짜만 보면 되나?",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 일단 찾아보자.",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-03.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong and Ipalgong's husband D lean over a laptop and freeze at what they see.",
+      "caption": "검색 결과를 열었더니",
+      "dialogue": [
+        {
+          "text": "D: 어, 이거...",
+          "pos": "tl"
+        },
+        {
+          "text": "잠깐, 기준이 따로 있어?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-04.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong and Ipalgong's husband D point at the laptop screen together, surprised.",
+      "caption": "정답은 이거였어요",
+      "dialogue": [
+        {
+          "text": "연말이 기준이구나!",
+          "pos": "tl"
+        }
+      ],
+      "info": "기본공제 대상은 12월 31일 현재 상황으로 판단해요",
+      "highlight": "12월 31일",
+      "image": "images/panel-05.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong writes two dates on a notepad with a pen while D, her husband (short dark hair, navy sweater, a man), sits beside her and watches.",
+      "caption": "단 하루 차이",
+      "dialogue": [
+        {
+          "text": "D: 그럼 날짜별로 어떻게 돼?",
+          "pos": "tr"
+        }
+      ],
+      "info": "12월 31일 출생은 그해, 1월 1일 출생은 다음 해 공제로 봐요",
+      "highlight": "다음 해",
+      "image": "images/panel-06.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong holds a baby document folder and points to the date line without any visible text.",
+      "caption": "출생신고일이 아니라요",
+      "dialogue": [
+        {
+          "text": "신고한 날이 아니라 태어난 날?",
+          "pos": "tl"
+        }
+      ],
+      "info": "출산 세액공제는 그해 '출산한' 자녀가 대상이에요",
+      "highlight": "출산한",
+      "image": "images/panel-07.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong smiles calmly and closes the laptop while Ipalgong's husband D nods warmly.",
+      "caption": "이팔공의 한마디",
+      "dialogue": [
+        {
+          "text": "날짜를 맞추려는 게 아니에요.",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 제도를 알아둔 거지!",
+          "pos": "br"
+        }
+      ],
+      "info": "공제 세부 요건은 국세청 안내에서 확인해요",
+      "highlight": "국세청",
+      "image": "images/panel-08.png"
+    },
+    {
+      "type": "closing",
+      "title": "연말 출산, 공제 알고 계셨어요?",
+      "body": "알고 있었다 vs 처음 알았다, 편하게 남겨 주세요. 예비아빠에게 보내 같이 확인해요 ↓",
+      "image": "images/panel-01.png"
+    }
+  ],
+  "caption": "연말 출산, 공제 달라질까? 🗓\n\n예정일이 12월 말이라 걱정하던 이팔공과 D의 이야기예요. 날짜를 맞추려는 게 아니라 제도를 확인한 거예요.\n\n✔ 기본공제 대상은 12월 31일 현재 상황으로 판단해요\n✔ 12월 31일 출생은 그해, 1월 1일 출생은 다음 해 공제로 봐요\n✔ 출산 세액공제도 그해 '출산한' 자녀가 대상이에요\n✔ 세부 요건은 국세청 안내에서 확인해요\n\n연말 출산 앞둔 친구가 떠올랐다면 '너 공제 기준일 알아?' 하고 보내주세요.\n남편한테도 언급해주세요 👇\n\n공제 기준일, 알고 있었다 vs 처음 알았다? 댓글로 알려 주세요.\n\n저장해두고 필요할 때 꺼내 보세요.\n※ 2026-12-07 기준 · 국세청 등 공식 안내에서 최신 내용을 확인하세요.",
+  "hashtags": [
+    "#연말정산",
+    "#출산공제",
+    "#기본공제",
+    "#12월출산",
+    "#임신후기",
+    "#세액공제",
+    "#임산부",
+    "#출산준비",
+    "#정부지원",
+    "#예비맘",
+    "#예비아빠",
+    "#육아툰"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 5,
+      "text": "공제대상 부양가족 해당 여부는 과세기간 종료일(12월 31일) 현재의 상황에 따른다(소득세법 제53조 제4항)",
+      "value": "12월 31일"
+    },
+    {
+      "id": "c2",
+      "card": 6,
+      "text": "과세기간은 1월 1일~12월 31일이므로 12월 31일 출생 자녀는 그해, 1월 1일 출생 자녀는 다음 해 공제대상으로 판정된다",
+      "value": "다음 해"
+    },
+    {
+      "id": "c3",
+      "card": 6,
+      "text": "출생일이 12월 31일이면 그해 귀속, 1월 1일이면 다음 해 귀속이다(소득세법 제5조·제53조④)",
+      "value": "1월 1일"
+    },
+    {
+      "id": "c4",
+      "card": 7,
+      "text": "출산·입양 자녀세액공제는 해당 과세기간에 출산하거나 입양 신고한 공제대상자녀에 적용된다(소득세법 제59조의2③)",
+      "value": "출산한"
+    },
+    {
+      "id": "c5",
+      "card": 8,
+      "text": "공제 세부 요건은 국세청 연말정산(근로소득) 안내에서 확인한다",
+      "value": "국세청"
+    },
+    {
+      "id": "c6",
+      "card": 2,
+      "text": "출산 예정일이 12월 말일 때 1월 1일을 넘기면 공제에서 손해인지 묻는 질문 (대사 속 12월 시점 언급, 과세기간 1월 1일~12월 31일)",
+      "value": "12월"
+    }
+  ],
+  "status": "rendered",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280405&efYd=20260101",
+        "source_quote": "④ 제50조, 제51조 및 제59조의2에 따른 공제대상 배우자, 공제대상 부양가족, 공제대상 장애인 또는 공제대상 경로우대자에 해당하는지 여부의 판정은 해당 과세기간의 과세기간 종료일 현재의 상황에 따른다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280405&efYd=20260101",
+        "source_quote": "제5조(과세기간) ① 소득세의 과세기간은 1월 1일부터 12월 31일까지 1년으로 한다. / 제53조④ ... 판정은 해당 과세기간의 과세기간 종료일 현재의 상황에 따른다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280405&efYd=20260101",
+        "source_quote": "제5조(과세기간) ① 소득세의 과세기간은 1월 1일부터 12월 31일까지 1년으로 한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "FIXED",
+        "before": "공제 판정은 출생신고일이 아닌 출생일 기준이에요",
+        "after": "출산 세액공제는 그해 '출산한' 자녀가 대상이에요",
+        "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=6596",
+        "source_quote": "출산·입양 공제대상 자녀 : 해당 과세기간에 출산하거나 입양 신고한 공제대상 자녀가 있는 경우 첫째 30만원, 둘째 50만원, 셋째 이상인 경우 연 70만원을 종합소득 산출세액에서 공제합니다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c5",
+        "verdict": "OK",
+        "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=6596",
+        "source_quote": "(국세청 '근로소득' 안내 페이지 — 자녀세액공제 등 공제 요건 안내) 출산·입양 공제대상 자녀 : 해당 과세기간에 출산하거나 입양 신고한 공제대상 자녀가 있는 경우 ...",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c6",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280405&efYd=20260101",
+        "source_quote": "제5조(과세기간) ① 소득세의 과세기간은 1월 1일부터 12월 31일까지 1년으로 한다.",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "소득세법 [시행 2026.1.1. 법률 제21221호] 본문 직접 확인(근거는 시행령 제106조가 아니라 법 제53조④). '출생신고일 무관'을 명시한 공식 문장은 찾지 못해, 법령 문언(출산 vs 입양 신고)대로 카드 7·캡션을 좁혀 고침. 패널 캡션 '이틀의 차이'는 12/31↔1/1이 하루 차이라 '단 하루 차이'로 수정."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}

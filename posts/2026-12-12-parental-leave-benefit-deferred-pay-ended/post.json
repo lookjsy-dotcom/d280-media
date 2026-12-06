@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-12-parental-leave-benefit-deferred-pay-ended",
+  "topic": "육아휴직 급여 일부를 나중에 받는 사후지급금 제도, 지금도 있을까",
+  "target_stage": "임신 중기~출산 후",
+  "hook_type": "통념뒤집기",
+  "format": "webtoon",
+  "template": "f-webtoon",
+  "base_date": "2026-12-07",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "맘카페 글 보고 놀란 예비맘",
+      "title": "휴직 급여 25%\n나중에 준다고?",
+      "highlight": "25%",
+      "sub": "이팔공이 읽은 맘카페 글, 진짜일까? 결과는 끝 장면에",
+      "scene": "Ipalgong sits on the sofa scrolling a phone with a surprised round mouth and one sweat drop.",
+      "image": "images/panel-01.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong sits at the kitchen table reading a long post on her phone with a puzzled tilted head.",
+      "caption": "맘카페에서 육아휴직 글을 읽던 밤",
+      "dialogue": [
+        {
+          "text": "휴직 급여 25%는 복직하고 받는대?",
+          "pos": "tl"
+        },
+        {
+          "text": "그럼 생활비는 어떡하지...",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-02.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D sits next to Ipalgong with a calculator, both looking worried.",
+      "caption": "D와 휴직 생활비를 계산해요",
+      "dialogue": [
+        {
+          "text": "D: 몇 달은 덜 받는 거네?",
+          "pos": "tl"
+        },
+        {
+          "text": "적금부터 확인해야 하나...",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-03.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong scrolls to the bottom of the post and freezes with wide eyes, the phone glowing in the dark kitchen.",
+      "caption": "그런데 글 맨 아래를 내리다가",
+      "dialogue": [
+        {
+          "text": "잠깐, 이 글 날짜가...?",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 왜? 뭐가 이상해?",
+          "pos": "bl"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-04.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D leans in and Ipalgong opens a laptop, both with surprised round eyes.",
+      "caption": "공식 안내를 먼저 열어보기로 했어요",
+      "dialogue": [
+        {
+          "text": "D: 공식 사이트부터 보자.",
+          "pos": "tl"
+        },
+        {
+          "text": "어? 설명이 달라...?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-05.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong holds a notebook and points at the laptop screen with a thoughtful face, Ipalgong's husband D nods beside her.",
+      "caption": "첫 번째 정답은 옛날 제도였어요",
+      "dialogue": [
+        {
+          "text": "예전엔 있던 제도래!",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 이름이 뭐였지?",
+          "pos": "bl"
+        }
+      ],
+      "info": "예전엔 급여의 25%를 복직 6개월 뒤에 주는 사후지급금이 있었어요",
+      "highlight": "25%",
+      "image": "images/panel-06.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong smiles with relief at the laptop while Ipalgong's husband D gives a small thumbs up.",
+      "caption": "두 번째 정답은 지금 기준이에요",
+      "dialogue": [
+        {
+          "text": "D: 지금은 없어졌다고?",
+          "pos": "tl"
+        },
+        {
+          "text": "휴직 중에 다 받는대!",
+          "pos": "br"
+        }
+      ],
+      "info": "2025년 1월부터 쓴 휴직분은 사후지급금 없이 전액 받아요",
+      "highlight": "전액",
+      "image": "images/panel-07.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D checks a wall calendar while Ipalgong writes a condition in her notebook.",
+      "caption": "받으려면 조건은 챙겨야 해요",
+      "dialogue": [
+        {
+          "text": "D: 아무나 받는 건 아니네.",
+          "pos": "tl"
+        },
+        {
+          "text": "이것도 메모!",
+          "pos": "br"
+        }
+      ],
+      "info": "급여는 휴직 시작 전 피보험 단위기간이 180일 이상이어야 해요",
+      "highlight": "180일 이상",
+      "image": "images/panel-08.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong closes the laptop with a calm closed-eye smile and holds up her phone, Ipalgong's husband D smiles beside her.",
+      "caption": "이제는 글 날짜부터 확인해요",
+      "dialogue": [
+        {
+          "text": "오래된 글은 날짜부터 보자.",
+          "pos": "tr"
+        },
+        {
+          "text": "D: 같이 챙기자!",
+          "pos": "bl"
+        }
+      ],
+      "info": "현행 기준과 신청 방법은 고용24나 1350에서 확인하세요",
+      "highlight": "1350",
+      "image": "images/panel-09.png"
+    },
+    {
+      "type": "closing",
+      "title": "휴직 급여 글은 날짜부터 확인해요",
+      "body": "알고 있었다 vs 처음 알았다, 댓글로 알려주세요. 남편이나 예비 아빠에게도 보내주세요. 급여액과 신청 방법은 고용24나 1350에서 현행 기준으로 확인하세요.",
+      "image": "images/panel-01.png"
+    }
+  ],
+  "caption": "휴직 급여 25%는 나중에 준다고?\n\n맘카페 오래된 글을 보고 놀란 이팔공, 공식 안내를 열어봤어요.\n\n1. 예전엔 육아휴직 급여의 25%를 복직 6개월 뒤에 주는 사후지급금이 있었어요.\n2. 2025년 1월 1일부터 사용한 육아휴직분은 사후지급금 없이 휴직 중에 전액 받아요. (2024년까지 쓴 휴직분은 예전 방식이 적용돼요)\n3. 급여는 휴직 시작 전 피보험 단위기간이 합산 180일 이상이어야 해요.\n\n급여액과 신청 방법은 바뀔 수 있으니 고용24나 고용노동부 상담센터 1350에서 현행 기준을 먼저 확인하세요.\n\n알고 있었다 vs 처음 알았다, 댓글로 알려주세요. 남편에게도 보내주세요.\n\n저장해두고 필요할 때 꺼내 보세요. (2026-12-07 기준)",
+  "hashtags": [
+    "#임산부",
+    "#임신",
+    "#출산준비",
+    "#정부지원",
+    "#육아휴직",
+    "#육아정보",
+    "#예비맘",
+    "#직장인임산부",
+    "#임신중기",
+    "#D280",
+    "#육아휴직급여",
+    "#고용보험"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 1,
+      "text": "육아휴직 급여의 25%를 복직 후 지급하던 사후지급금 제도가 있었다",
+      "value": "25%",
+      "source_hint": "https://www.moel.go.kr"
+    },
+    {
+      "id": "c2",
+      "card": 2,
+      "text": "맘카페 글: 휴직 급여 25%는 복직 후에 받는다는 주장 (연출용 오래된 정보, 25%는 c1과 동일)",
+      "value": "25%",
+      "source_hint": "https://www.moel.go.kr"
+    },
+    {
+      "id": "c3",
+      "card": 6,
+      "text": "사후지급금은 급여의 25%를 복직 6개월 뒤에 지급하는 방식이었다",
+      "value": "6개월",
+      "source_hint": "https://www.ei.go.kr"
+    },
+    {
+      "id": "c4",
+      "card": 7,
+      "text": "2025년 1월 1일부터 사용한 육아휴직분은 사후지급금 없이 휴직 기간 중 전액 지급한다",
+      "value": "2025년 1월",
+      "source_hint": "https://www.ei.go.kr"
+    },
+    {
+      "id": "c5",
+      "card": 8,
+      "text": "육아휴직 급여는 육아휴직을 시작한 날 이전 피보험 단위기간이 합산하여 180일 이상이어야 한다",
+      "value": "180일",
+      "source_hint": "https://www.law.go.kr/법령/고용보험법/제70조"
+    },
+    {
+      "id": "c6",
+      "card": 9,
+      "text": "급여 문의처는 고용노동부 고객상담센터 1350, 온라인 신청은 고용24",
+      "value": "1350",
+      "source_hint": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/WII000001460"
+    }
+  ],
+  "status": "rendered",
+  "story_formula": "T2 (통념뒤집기, 남편 D)",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/gvrnPolicy/view/H2410000001114433?policyType=G00301&Mcode=11218",
+        "source_quote": "현재 육아휴직급여는 월 150만 원이고 이 중 25%는 복귀 6개월 뒤에 지급하고 있으나 내년부터는 월 최대 250만 원까지 지원하고, 사후지급 없이 육아휴직기간 중 전액 지급한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/gvrnPolicy/view/H2410000001114433?policyType=G00301&Mcode=11218",
+        "source_quote": "현재 육아휴직급여는 월 150만 원이고 이 중 25%는 복귀 6개월 뒤에 지급하고 있으나 내년부터는 월 최대 250만 원까지 지원하고, 사후지급 없이 육아휴직기간 중 전액 지급한다.",
+        "checked_at": "2026-12-07",
+        "note": "맘카페 글 연출(옛 제도). 25%는 c1과 동일 근거"
+      },
+      {
+        "id": "c3",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/gvrnPolicy/view/H2410000001114433?policyType=G00301&Mcode=11218",
+        "source_quote": "현재 육아휴직급여는 월 150만 원이고 이 중 25%는 복귀 6개월 뒤에 지급하고 있으나 내년부터는 월 최대 250만 원까지 지원하고, 사후지급 없이 육아휴직기간 중 전액 지급한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "FIXED",
+        "source_url": "https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202501020115136950068",
+        "source_quote": "25.1.1.부터 사용한 육아휴직기간에 대한 급여지급시 사후지급금 없이 전액 지급됩니다.",
+        "checked_at": "2026-12-07",
+        "before": "지금은 사후지급금이 폐지돼 급여를 휴직 중에 전액 받아요",
+        "after": "2025년 1월부터 쓴 휴직분은 사후지급금 없이 전액 받아요",
+        "note": "폐지 시점(2025.1.1. 사용분부터) 명시. 현행 고용보험법 시행령 제95조(2026.9.18. 시행)에 사후지급 조항 없음 확인"
+      },
+      {
+        "id": "c5",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/고용보험법/제70조",
+        "source_quote": "육아휴직을 시작한 날 이전에 제41조 에 따른 피보험 단위기간이 합산하여 180일 이상인 피보험자에게 육아휴직 급여를 지급한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c6",
+        "verdict": "OK",
+        "source_url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systId=SI00000398",
+        "source_quote": "고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)",
+        "checked_at": "2026-12-07",
+        "note": "고용24 개인 정책 메뉴에 '육아휴직급여 신청' 온라인 메뉴 확인"
+      }
+    ],
+    "notes": "사후지급금 폐지: 정부 발표(2024.10.8.)와 고용노동부 민원답변으로 확인, 현행 시행령에 사후지급 조항 없음. 카드7을 '폐지'에서 '2025년 1월부터 쓴 휴직분은 전액'으로 정밀화(2024년 사용분은 여전히 복직 6개월 후 사후지급)."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}

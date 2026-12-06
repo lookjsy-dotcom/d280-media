@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-08-gas-birth-household-discount",
+  "topic": "난방비 할인: 도시가스엔 출산가구 없음, 출산가구 할인은 전기요금",
+  "target_stage": "출산 후~생후 3개월",
+  "hook_type": "통념뒤집기",
+  "format": "webtoon",
+  "template": "f-webtoon",
+  "base_date": "2026-12-07",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "난방비 할인 찾다가",
+      "title": "난방비 할인 찾았는데\n가스엔 없대요",
+      "highlight": "가스엔 없대요",
+      "sub": "출산가구 할인은 어디에 있을까? 결과는 끝 장면에",
+      "scene": "Ipalgong sits at the kitchen table staring at a utility bill with one hand on her cheek, looking worried.",
+      "image": "images/panel-01.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong sits at the kitchen table holding a utility bill and sighing softly.",
+      "caption": "겨울 첫 고지서가 도착했어요",
+      "dialogue": [
+        {
+          "text": "난방 시즌이 시작됐는데...",
+          "pos": "tl"
+        },
+        {
+          "text": "아기 오면 더 따뜻하게 해야지.",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-02.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong's husband D sits next to Ipalgong and looks at the bill kindly.",
+      "caption": "D가 다정하게 말해요",
+      "dialogue": [
+        {
+          "text": "D: 난방 틀면 되지, 걱정 마.",
+          "pos": "tl"
+        },
+        {
+          "text": "그래도 요금은 어쩌지?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-03.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong looks at her phone with wide eyes while Ipalgong's husband D leans in curiously.",
+      "caption": "그때 폰에서 본 한 줄",
+      "dialogue": [
+        {
+          "text": "D: 뭐 봤어?",
+          "pos": "tl"
+        },
+        {
+          "text": "출산가구 할인이 있대! 가스일까?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-04.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong frowns at a laptop screen while Ipalgong's husband D scratches his head beside her.",
+      "caption": "그런데 가스 쪽은...",
+      "dialogue": [
+        {
+          "text": "D: 어... 우리는 해당 안 되나 봐.",
+          "pos": "tl"
+        },
+        {
+          "text": "잠깐, 이 목록에 우리가 없네...?",
+          "pos": "br"
+        }
+      ],
+      "info": "",
+      "highlight": "",
+      "image": "images/panel-05.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong and Ipalgong's husband D look at a laptop together, a little disappointed.",
+      "caption": "도시가스 경감 대상을 봤어요",
+      "dialogue": [
+        {
+          "text": "가스엔 출산가구가 없구나...",
+          "pos": "tl"
+        }
+      ],
+      "info": "도시가스 경감은 수급자·차상위·중증장애인·유공자·다자녀가구 대상이에요",
+      "highlight": "다자녀가구",
+      "image": "images/panel-06.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong notices something on her phone and her eyes light up, while Ipalgong's husband D looks over.",
+      "caption": "그때 다시 발견!",
+      "dialogue": [
+        {
+          "text": "출산가구 할인은 전기요금이래!",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 아, 전기는 한전이지?",
+          "pos": "br"
+        }
+      ],
+      "info": "출산가구 전기요금 할인은 한전 쪽 제도예요",
+      "highlight": "전기요금",
+      "image": "images/panel-07.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong writes in a notepad next to a phone and a small stack of papers.",
+      "caption": "대상·금액은 한전에서 확인해요",
+      "dialogue": [
+        {
+          "text": "조건이 있을 수 있으니 확인부터!",
+          "pos": "tl"
+        }
+      ],
+      "info": "대상과 할인 내용은 한전(한전ON·123)에서 확인해요",
+      "highlight": "한전",
+      "image": "images/panel-08.png"
+    },
+    {
+      "type": "panel",
+      "scene": "Ipalgong proudly closes her notepad while Ipalgong's husband D gives a warm thumbs up.",
+      "caption": "이팔공의 한마디",
+      "dialogue": [
+        {
+          "text": "가스는 가스, 전기는 전기!",
+          "pos": "tl"
+        },
+        {
+          "text": "D: 내일 한전부터 알아보자.",
+          "pos": "br"
+        }
+      ],
+      "info": "도시가스 경감과 출산가구 전기요금 할인은 별개예요",
+      "highlight": "별개",
+      "image": "images/panel-09.png"
+    },
+    {
+      "type": "closing",
+      "title": "출산가구 할인, 알고 계셨어요?",
+      "body": "알고 있었다 vs 처음 알았다, 편하게 남겨 주세요. 예비아빠에게 보내 같이 확인해요 ↓",
+      "image": "images/panel-01.png"
+    }
+  ],
+  "caption": "난방비 할인 찾았는데 가스엔 없대요 🔥\n\n이팔공도 고지서 앞에서 한참 찾다 알게 됐어요.\n\n✔ 도시가스 요금 경감은 수급자·차상위·중증장애인·유공자·다자녀가구 대상이에요\n✔ 출산가구는 도시가스 경감 대상 목록에 없어요\n✔ 출산가구 전기요금 할인은 한전 쪽 제도예요\n✔ 대상과 할인 내용은 한전(한전ON·123)에서 확인해요\n\n난방비 걱정하는 친구가 떠올랐다면 '너 이거 확인해 봤어?' 하고 보내주세요.\n남편한테도 언급해주세요 👇\n\n출산가구 할인, 알고 있었다 vs 처음 알았다? 댓글로 알려 주세요.\n\n저장해두고 필요할 때 꺼내 보세요.\n※ 2026-12-07 기준 · 정부24·한전 공식 안내에서 최신 내용을 확인하세요.",
+  "hashtags": [
+    "#난방비",
+    "#도시가스",
+    "#전기요금",
+    "#출산가구",
+    "#신생아",
+    "#겨울육아",
+    "#임산부",
+    "#출산준비",
+    "#정부지원",
+    "#예비맘",
+    "#예비아빠",
+    "#육아툰"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 5,
+      "text": "도시가스 요금 경감 대상은 수급자·차상위·중증장애인·유공자·다자녀가구 등이며 출산가구 항목은 없다",
+      "value": "다자녀가구",
+      "source_hint": "https://www.gov.kr/portal/service/serviceInfo/B55121000003"
+    },
+    {
+      "id": "c2",
+      "card": 6,
+      "text": "출산가구 전기요금 할인은 한국전력(한전) 쪽 제도다 (세부 수치는 원문 미확인, 수치 미기재)",
+      "value": "전기요금",
+      "source_hint": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/B41000200003"
+    },
+    {
+      "id": "c3",
+      "card": 7,
+      "text": "출산가구 전기요금 할인의 대상과 할인 내용은 한전ON·고객센터 123에서 확인한다 (세부 수치 미기재)",
+      "value": "한전",
+      "source_hint": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/B41000200003"
+    },
+    {
+      "id": "c4",
+      "card": 8,
+      "text": "도시가스 요금 경감과 출산가구 전기요금 할인은 별개 제도다",
+      "value": "별개",
+      "source_hint": "https://www.gov.kr/portal/service/serviceInfo/B55121000003 ; https://www.gov.kr/portal/rcvfvrSvc/dtlEx/B41000200003"
+    }
+  ],
+  "status": "rendered",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/service/serviceInfo/B55121000003",
+        "source_quote": "생계급여, 주거급여, 의료급여 또는 교육급여의 수급자 / 차상위계층 / 장애의 정도가 심한 장애인 / 1~3급 신체장해등급 판정을 받은 5.18민주화운동 관련자 / 1~3급 상이등급 판정을 받은 국가유공자 / 독립유공자 또는 선순위 유족 / 자녀 또는 손자녀 3인 이상 다자녀가구 / 위탁아동의 수를 포함한 자녀 또는 손자녀 3인 이상 위탁가정 다자녀가구",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/B41000200003",
+        "source_quote": "서비스명: 전기 요금 복지할인 / 소관기관: 한국전력공사 / 지원대상: ○ 출산 가구",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/B41000200003",
+        "source_quote": "한전 ON : https://online.kepco.co.kr 가입 후 진행 / 문의처 한전 고객센터 (국번없이) (☎123)",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/B41000200003",
+        "source_quote": "전기 요금 복지할인(소관기관 한국전력공사, 지원대상 '출산 가구' 포함) — 별도 서비스인 정부24 B55121000003 '사회적 배려대상자 도시가스요금 경감'(소관기관 한국가스공사)의 지원대상에는 출산가구 항목 없음",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "재작성본 재검증(2026-12-07). 정부24 B55121000003(최종수정 2026.12.02) 도시가스 경감 대상에 출산가구·임산부·영아 없음, 다자녀(3인 이상)만. 정부24 B41000200003 '전기 요금 복지할인'(소관기관 한국전력공사, 최종수정 2026.08.14) 지원대상에 '○ 출산 가구' 명시, 신청 한전ON·문의 123. kepco.co.kr는 config 공식 도메인에 없어 source_url은 정부24로 기록(한전 원문은 단서로만). 카드에 금액·비율 수치 없음 → 수치 대조 불필요. c4 근거 문장은 두 정부24 페이지의 소관기관·대상 비교를 요약한 것(직접 인용 아님: 서비스명·소관기관·대상 문구는 원문). 카드 수 10장 유지, 문구 수정 없음."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  }
+}
