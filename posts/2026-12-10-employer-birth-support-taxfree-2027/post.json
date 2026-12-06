@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-10-employer-birth-support-taxfree-2027",
+  "topic": "회사 출산지원금 비과세 조건과 2027년 정부안",
+  "target_stage": "임신 중기~출산 후 2년",
+  "hook_type": "마감",
+  "format": "magazine",
+  "template": "g-kmag",
+  "only_kinds": [
+    "carousel"
+  ],
+  "base_date": "2026-12-07",
+  "photo_style": "flatlay",
+  "theme": "sky",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "저장해두고 보세요",
+      "title": "회사 출산지원금\n세금 뗐다면\n확인하세요",
+      "highlight": "세금 뗐다면",
+      "sub": "비과세 조건과 2027년 바뀌는 점, 우리 회사는 어느 쪽일까요?",
+      "image": "images/01.png"
+    },
+    {
+      "type": "point",
+      "no": 1,
+      "title": "회사 지원금, 조건 맞으면 비과세",
+      "highlight": "출생일 이후 2년 이내",
+      "body": "자녀 출생일 이후 2년 이내에 회사에서 최대 두 차례 받은 출산지원금은 전액 비과세예요(친족 등 특수관계인 제외). 우리 회사 지급이 조건에 맞는지는 급여 담당자와 확인해요.",
+      "image": "images/02.png"
+    },
+    {
+      "type": "table",
+      "no": 2,
+      "title": "현행과 개정안, 이렇게 달라요",
+      "lead": "개정안은 국회를 통과했지만 아직 공포 전이에요",
+      "rows": [
+        [
+          "구분",
+          "내용"
+        ],
+        [
+          "현행",
+          "자녀 출생일 이후 2년 이내 지급분, 최대 2회"
+        ],
+        [
+          "개정안",
+          "임신일부터 출생 후 2년 이내 지급분, 2027년 1월 1일 이후 지급분부터(정부안 기준)"
+        ]
+      ],
+      "note": "소득세법 개정안은 2026년 12월 2일 국회 본회의를 통과했어요. 최종 조문은 공포된 법률로 확인해요.",
+      "highlight": "개정안",
+      "image": "images/03.png"
+    },
+    {
+      "type": "point",
+      "no": 3,
+      "title": "받는 시점이 갈릴 수 있어요",
+      "highlight": "지급 시점",
+      "body": "개정안대로면 2027년 1월 1일 이후 지급분부터 임신 중 받은 지원금도 비과세 대상이 돼요. 지금은 출생일 이후 지급분만 해당하니 회사에 지급 시기를 먼저 물어봐요.",
+      "image": "images/04.png"
+    },
+    {
+      "type": "point",
+      "no": 4,
+      "title": "정부·지자체 지원과는 별개",
+      "highlight": "별개",
+      "body": "회사가 주는 지원금은 정부나 지자체 지원과 따로예요. 서로 헷갈려 신청을 놓치지 않게 각각 확인해요.",
+      "image": "images/05.png"
+    },
+    {
+      "type": "list",
+      "title": "인사팀에 물어볼 세 가지",
+      "items": [
+        "우리 회사 출산지원금이 있는지",
+        "지급 시기가 임신 중인지 출산 후인지",
+        "세금 처리는 어떻게 되는지"
+      ],
+      "tip": "임신 중기라면 지급 규정을 미리 확인해두세요.",
+      "highlight": "지급 시기",
+      "image": "images/06.png"
+    },
+    {
+      "type": "closing",
+      "title": "우리 회사 출산지원금은?",
+      "body": "있다 vs 없다 vs 모른다, 편하게 댓글로 알려주세요 ↓",
+      "image": "images/07.png"
+    }
+  ],
+  "caption": "회사 출산지원금, 세금 뗐다면 확인하세요.\n\n비과세 조건과 2027년 바뀌는 점, 인사팀에 물어볼 것만 정리했어요.\n\n✔ 현행: 자녀 출생일 이후 2년 이내, 회사에서 최대 두 차례 받은 출산지원금은 전액 비과세예요.\n✔ 개정안(정부안 기준): 임신일부터 출생 후 2년 이내 지급분으로 확대, 2027년 1월 1일 이후 지급분부터예요.\n✔ 소득세법 개정안은 12월 2일 국회 본회의를 통과했어요. 공포 전이라 최종 조문은 공포된 법률로 확인하세요.\n✔ 회사 지원금은 정부·지자체 지원과 별개예요.\n\n인사팀에 지원금 유무, 지급 시기, 세금 처리를 물어보세요.\n\n회사 다니는 예비맘 친구가 떠올랐다면 '회사 출산지원금 확인했어?' 하고 보내주세요.\n\n💌 아무 댓글 남겨주시면 시기별 체크리스트 DM으로 보내드려요\n\n남편한테도 언급해주세요 👇\n\n※ 2026-12-07 기준 · 국세청·기획재정부 공식 안내에서 최신 내용 확인",
+  "hashtags": [
+    "#출산지원금",
+    "#비과세",
+    "#세제개편안",
+    "#2027",
+    "#임산부",
+    "#임신",
+    "#출산준비",
+    "#직장맘",
+    "#정부지원",
+    "#예비맘",
+    "#초보맘",
+    "#육아정보",
+    "#육아꿀팁",
+    "#출산혜택"
+  ],
+  "cover_image_prompt": "Vertical 4:5 photorealistic film photograph, cool sky-toned Korean dining nook with a round white table beside a cool window, soft overcast daylight, subtle fine film grain, muted low-contrast color, same hands in white shirt cuffs only, no face. From above, a hand holds a plain unmarked envelope up beside a small pair of scissors, suspiciously light, as if wondering how much will be left after deductions. No readable text, no letters, no numbers, no logos, no brands, no baby socks, no gauze, no blank-paper arrangement.",
+  "claims": [
+    {
+      "id": "c1",
+      "card": 2,
+      "text": "자녀 출생일 이후 2년 이내 사용자로부터 지급받는 출산지원금 전액 비과세, 친족 등 특수관계인 제외 (소득세법 제12조제3호머목1))",
+      "value": "출생일 이후 2년 이내",
+      "source_hint": "https://www.nts.go.kr"
+    },
+    {
+      "id": "c2",
+      "card": 3,
+      "text": "현행 비과세는 자녀 출생일 이후 2년 이내 첫 번째와 두 번째 지급분(최대 2회), 사용자별 계산 (소득세법 시행령 제17조의2제2항)",
+      "value": "최대 2회",
+      "source_hint": "https://www.nts.go.kr"
+    },
+    {
+      "id": "c3",
+      "card": 3,
+      "text": "2026년 세제개편안(정부안): 비과세 기간을 '자녀 임신일부터 출생일 이후 2년 이내'로 확대, 자녀당 최대 2회 유지",
+      "value": "임신일부터 출생 후 2년 이내",
+      "source_hint": "https://www.mof.go.kr"
+    },
+    {
+      "id": "c4",
+      "card": 3,
+      "text": "정부안 적용시기: 2027년 1월 1일 이후 지급받는 분부터",
+      "value": "2027년 1월 1일",
+      "source_hint": "https://www.mof.go.kr"
+    },
+    {
+      "id": "c5",
+      "card": 4,
+      "text": "현행은 출생일 이후 지급분만 비과세 → 개정안대로면 2027년 1월 1일 이후 임신 중 지급분도 비과세",
+      "value": "2027년 1월 1일 이후 임신 중 지급분",
+      "source_hint": "https://www.nts.go.kr"
+    },
+    {
+      "id": "c6",
+      "card": 5,
+      "text": "비과세 대상은 '사용자로부터 지급받는 급여' — 정부·지자체 출산 지원과는 별개",
+      "value": "회사 지원금과 정부·지자체 지원은 별개",
+      "source_hint": "https://www.nts.go.kr"
+    },
+    {
+      "id": "c7",
+      "card": 3,
+      "text": "소득세법 일부개정법률안(대안)(재정경제기획위원장, 의안번호 2223414) 2026년 12월 2일 국회 본회의 원안가결, 공포일 미정",
+      "value": "2026년 12월 2일 본회의 통과",
+      "source_hint": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_947B313C51A749D7A6E736ABB483DD"
+    }
+  ],
+  "status": "rendered",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "FIXED",
+        "before": "근로자나 배우자의 출산 후 2년 이내에 회사가 주는 출산지원금은 비과세로 안내돼요. 우리 회사 지급이 조건에 맞는지는 급여 담당자와 확인해요.",
+        "after": "자녀 출생일 이후 2년 이내에 회사에서 최대 두 차례 받은 출산지원금은 전액 비과세예요(친족 등 특수관계인 제외). 우리 회사 지급이 조건에 맞는지는 급여 담당자와 확인해요.",
+        "source_url": "https://www.law.go.kr/법령/소득세법/제12조",
+        "source_quote": "근로자(사용자와 대통령령으로 정하는 특수관계에 있는 자는 제외한다) 또는 그 배우자의 출산과 관련하여 자녀의 출생일 이후 2년 이내에 사용자로부터 대통령령으로 정하는 바에 따라 최대 두 차례에 걸쳐 지급받는 급여(…) 전액",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/소득세법시행령/제17조의2",
+        "source_quote": "사용자로부터 해당 급여를 지급받는 횟수에 관계 없이 자녀의 출생일 이후 2년 이내에 첫 번째와 두 번째 지급받는 급여를 말한다. 이 경우 근로자가 지급받는 급여의 횟수는 사용자별로 계산한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "FIXED",
+        "before": "정부안: 임신 중 지급분까지 확대",
+        "after": "개정안(정부안 기준): 임신일부터 출생 후 2년 이내 지급분",
+        "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+        "source_quote": "(7) 출산지원금 근로소득세 비과세 적용기간 확대(소득법 §12) … - 자녀출생일이후2년이내 → - 자녀임신일부터출생일 이후2년이내 / (제한) 자녀당최대2회 (좌동) / <적용시기> ‘27.1.1. 이후지급받는분부터적용",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "OK",
+        "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156773219",
+        "source_quote": "<적용시기> ‘27.1.1. 이후지급받는분부터적용",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c5",
+        "verdict": "FIXED",
+        "before": "정부안이 확정되면 임신 중에 받는지, 출산 후에 받는지에 따라 비과세 여부가 달라질 수 있어요. 확정 전에는 회사에 지급 시기를 먼저 물어봐요.",
+        "after": "개정안대로면 2027년 1월 1일 이후 지급분부터 임신 중 받은 지원금도 비과세 대상이 돼요. 지금은 출생일 이후 지급분만 해당하니 회사에 지급 시기를 먼저 물어봐요.",
+        "source_url": "https://www.law.go.kr/법령/소득세법/제12조",
+        "source_quote": "자녀의 출생일 이후 2년 이내에 사용자로부터 … 최대 두 차례에 걸쳐 지급받는 급여 … 전액",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c6",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/법령/소득세법/제12조",
+        "source_quote": "근로자 또는 그 배우자의 출산이나 자녀의 보육과 관련하여 사용자로부터 지급받는 다음의 급여",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c7",
+        "verdict": "OK",
+        "source_url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_947B313C51A749D7A6E736ABB483DD",
+        "source_quote": "[2223414] 소득세법 일부개정법률안(대안)(재정경제기획위원장) — 의결일자 2026-12-02, 의결결과 원안가결 (국회 열린국회정보 본회의 처리안건: RGS_PROC_DT 2026-12-02, PROC_RESULT_CD 원안가결, 찬성 142/투표 253, ANNOUNCE_DT 없음)",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "현행: 소득세법(2026.7.1. 시행본) 제12조제3호머목1), 시행령 제17조의2 원문 대조. 정부안: 2026 세제개편안 상세본(korea.kr 2026.7월 발표 첨부 '세법개정안 상세본' p.43) 원문 대조. 국회: 재경위 2026-11-30 의결 보도자료의 '정부안 중 주요 수정 내용'에 출산지원금 항목 없음 + 소득세법 대안(2223414) 2026-12-02 본회의 원안가결(공포 전) 확인. 단 대안 원문(조문)은 의안정보시스템이 JS 렌더링이라 직접 열지 못함 → 카드에 '정부안 기준', '최종 조문은 공포된 법률로 확인'을 남겨 단정하지 않음. '국회 확정 전' 표기는 사실과 달라져 교체. 표지 sub의 '2027년 정부안'도 '2027년 바뀌는 점'으로 교체(before: 비과세 조건과 2027년 정부안, 우리 회사는 어느 쪽일까요?)."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-07",
+    "problems": []
+  },
+  "photo_set": "codex-one-session"
+}
