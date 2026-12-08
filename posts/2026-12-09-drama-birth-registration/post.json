@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-09-drama-birth-registration",
+  "topic": "출생신고 미루다 큰일 날 뻔 — 공감형 B급 웹드라마 릴스 1화",
+  "target_stage": "출산 직후~1개월 부부",
+  "hook_type": "통념뒤집기",
+  "base_date": "2026-12-07",
+  "template": "g-kmag",
+  "only_kinds": [
+    "reel"
+  ],
+  "video_source": "pilot/drama-01 (Veo 3.1 Lite 무대사 동작 클립 + 2인 대사 TTS + 자막, 웹드라마 배역 brand/drama-cast)",
+  "dialogue": [
+    {
+      "who": "남편",
+      "line": "출생신고? 그거 천천히 해도 되잖아~"
+    },
+    {
+      "who": "아내",
+      "line": "...천천히?"
+    },
+    {
+      "who": "아내",
+      "line": "태어나고 한 달 안에 해야 돼. 늦으면 과태료야."
+    },
+    {
+      "who": "아내",
+      "line": "그리고 출생신고 할 때 부모급여, 아동수당도 같이 신청할 수 있어. 태어나고 육십 일 안에 신청해야 태어난 달부터 받아."
+    },
+    {
+      "who": "아내",
+      "line": "출생 후 기한 있는 거 정리해 뒀어요. 아무 댓글이나 남기면 디엠으로 보내드릴게요."
+    }
+  ],
+  "narration": [
+    "출생신고? 그거 천천히 해도 되잖아~",
+    "...천천히?",
+    "태어나고 한 달 안에 해야 돼. 늦으면 과태료야.",
+    "그리고 출생신고 할 때 부모급여, 아동수당도 같이 신청할 수 있어. 태어나고 육십 일 안에 신청해야 태어난 달부터 받아.",
+    "출생 후 기한 있는 거 정리해 뒀어요. 아무 댓글이나 남기면 디엠으로 보내드릴게요."
+  ],
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "출산 앞둔 부부 저장",
+      "title": "출생신고\n천천히 해도\n된다고?",
+      "highlight": "천천히",
+      "sub": "태어나고 1개월 안에 해야 해요"
+    },
+    {
+      "type": "point",
+      "no": 1,
+      "title": "기한은 1개월",
+      "highlight": "1개월",
+      "body": "출생신고는 출생 후 1개월 이내. 정당한 사유 없이 늦으면 5만원 이하 과태료 대상이에요."
+    },
+    {
+      "type": "point",
+      "no": 2,
+      "title": "신고할 때 같이 신청",
+      "highlight": "같이 신청",
+      "body": "출생신고 때 부모급여·아동수당 등을 함께 신청할 수 있어요(행복출산 원스톱). 출생신고 이후에 따로 신청해도 돼요."
+    },
+    {
+      "type": "point",
+      "no": 3,
+      "title": "60일 안에 신청",
+      "highlight": "60일",
+      "body": "출생일 포함 60일 이내에 신청하면 태어난 달부터 소급 지급돼요."
+    },
+    {
+      "type": "closing",
+      "title": "출생 후 기한 체크리스트",
+      "body": "아무 댓글이나 남겨주시면 DM으로 보내드려요"
+    }
+  ],
+  "caption": "\"출생신고? 천천히 해도 되잖아~\" 우리 집만 이런 거 아니죠? 😇\n\n✔ 출생신고는 출생 후 1개월 이내 (정당한 사유 없이 늦으면 5만원 이하 과태료 대상)\n✔ 병원이 출생 사실을 통보해도 부모의 출생신고는 따로 해야 해요\n✔ 출생신고 때 부모급여·아동수당 등을 한 번에 신청 가능(행복출산 원스톱)\n✔ 출생 후 60일까지 신청하면 소급 지원\n\n출생신고 미루고 있는 남편 있으면 태그 👀\n💌 아무 댓글 남겨주시면 출생 후 기한 체크리스트 DM으로 보내드려요\n\n※ 2026-12-07 기준 · 정부24·대법원 전자가족관계등록시스템에서 최신 내용 확인",
+  "hashtags": [
+    "#출생신고",
+    "#부모급여",
+    "#아동수당",
+    "#행복출산원스톱",
+    "#신생아",
+    "#출산준비",
+    "#육아꿀팁",
+    "#육아공감"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "card": 1,
+      "text": "출생신고는 출생 후 1개월 이내에 해야 함 (대사 3행·카드1·캡션)",
+      "value": "1개월",
+      "source_hint": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290741&efYd=20261002"
+    },
+    {
+      "id": "c2",
+      "card": 1,
+      "text": "정당한 사유 없이 기간 내 신고하지 않으면 5만원 이하 과태료 (대사 3행 '늦으면 과태료'·카드1·캡션)",
+      "value": "5만원 이하",
+      "source_hint": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290741&efYd=20261002"
+    },
+    {
+      "id": "c3",
+      "card": 2,
+      "text": "출생신고 시 부모급여·아동수당 등을 함께 신청할 수 있음(행복출산 원스톱, 출생신고 이후 신청도 가능) (대사 4행 '같이 신청할 수 있어'·카드2·캡션)",
+      "value": "함께 신청",
+      "source_hint": "https://www.gov.kr/portal/service/serviceInfo/174000000029"
+    },
+    {
+      "id": "c4",
+      "card": 3,
+      "text": "부모급여·아동수당 등은 출생일 포함 60일 이내 신청 시 출생일이 속한 달부터 소급 지급 (대사 4행 '태어나고 육십 일 안에 신청해야 태어난 달부터 받아'·카드3·캡션)",
+      "value": "60일",
+      "source_hint": "https://www.gov.kr/portal/service/serviceInfo/174000000029"
+    },
+    {
+      "id": "c5",
+      "card": 0,
+      "text": "의료기관 출생통보가 있어도 부모는 기존과 같이 출생신고를 해야 함 (캡션)",
+      "value": "신고 필요",
+      "source_hint": "https://www.scourt.go.kr/portal/news/NewsViewAction.work?seqnum=2665&gubun=6"
+    },
+    {
+      "id": "c6",
+      "card": 0,
+      "text": "출생신고는 인터넷(대법원 전자가족관계등록시스템)으로도 가능 (캡션 마지막 줄)",
+      "value": "인터넷 신고",
+      "source_hint": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000045"
+    }
+  ],
+  "status": "rendered",
+  "factcheck": {
+    "checked_at": "2026-12-07",
+    "claims": [
+      {
+        "id": "c1",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290741&efYd=20261002",
+        "source_quote": "출생의 신고는 출생 후 1개월 이내에 하여야 한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c2",
+        "verdict": "OK",
+        "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290741&efYd=20261002",
+        "source_quote": "이 법에 따른 신고의 의무가 있는 사람이 정당한 사유 없이 기간 내에 하여야 할 신고 또는 신청을 하지 아니한 때에는 5만원 이하의 과태료를 부과한다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c3",
+        "verdict": "FIXED",
+        "before": "(대사·narration 4행) 그리고 출생신고 할 때 부모급여, 아동수당도 같이 신청돼.",
+        "after": "그리고 출생신고 할 때 부모급여, 아동수당도 같이 신청할 수 있어.",
+        "source_url": "https://www.gov.kr/portal/service/serviceInfo/174000000029",
+        "source_quote": "출생신고 시 또는 출생신고 이후(※ 개별 서비스별 신청 기간은 \"지원대상\" 참조)",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c4",
+        "verdict": "FIXED",
+        "before": "(대사·narration 4행) 육십 일 안에 해야 태어난 달부터 받아. / 카드2 body '출생 후 60일까지 신청하면 소급 지원돼요'",
+        "after": "태어나고 육십 일 안에 신청해야 태어난 달부터 받아. / 카드3 신설 '출생일 포함 60일 이내에 신청하면 태어난 달부터 소급 지급돼요.'",
+        "source_url": "https://www.gov.kr/portal/service/serviceInfo/174000000029",
+        "source_quote": "부모급여, 아동수당, 양육수당, 기저귀·조제분유지원 : 출생 후 60일까지 신청시 소급지원 가능",
+        "source_url_extra": [
+          "https://www.gov.kr/portal/service/serviceInfo/135200000120",
+          "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309189_1141.html"
+        ],
+        "source_quote_extra": [
+          "출생일 포함 60일 이내 아동수당 신청 시, 출생일이 속하는 달부터 소급하여 지급",
+          "출생일로부터 60일 이내에 신청 시 출생 월부터 소급지원됩니다."
+        ],
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c5",
+        "verdict": "OK",
+        "source_url": "https://www.scourt.go.kr/portal/news/NewsViewAction.work?seqnum=2665&gubun=6",
+        "source_quote": "출생통보제가 시행되더라도 부모는 기존과 같이 출생신고를 해야 합니다.",
+        "checked_at": "2026-12-07"
+      },
+      {
+        "id": "c6",
+        "verdict": "OK",
+        "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000045",
+        "source_quote": "※ 인터넷(전자)신고는 대법원 전자가족관계등록시스템(http://efamily.scourt.go.kr)에서 하실 수 있습니다.",
+        "checked_at": "2026-12-07"
+      }
+    ],
+    "notes": "법령은 현행(시행 2026. 10. 2., 법률 제21857호) 본문으로 재확인. 대사 4행은 (1) '같이 신청돼'가 자동 신청처럼 들리고(공식: 출생신고 시 또는 이후 신청) (2) '육십 일 안에 해야'가 기산점 없이 출생신고 기한(1개월)과 섞여 들려 공식 표현(출생 후 60일까지 신청 시 소급)과 어긋날 소지가 있어 dialogue·narration을 같은 문장으로 수정. '태어난 달부터'는 정부24 아동수당·복지로 부모급여 안내의 '출생일이 속하는 달부터 소급'과 일치. 관문 형식 HOLD 대응: 카드 4장→5장(카드2를 '같이 신청'/'60일 안에 신청' 두 장으로 분리), hook_type '공감상황극'(관문 허용값 아님)→'통념뒤집기'(표지 '천천히 해도 된다고?'). '늦으면 과태료야'는 카드·캡션이 '정당한 사유 없이…5만원 이하 과태료 대상'으로 조건을 밝히므로 OK."
+  },
+  "gate": {
+    "status": "PASS",
+    "checked_at": "2026-12-09",
+    "problems": []
+  }
+}
