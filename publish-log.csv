@@ -97,3 +97,4 @@ time,id,kind,result,detail
 2026-12-12T21:24:38,2026-12-12-local-pregnancy-support-finder,carousel,published,18132239854861013
 2026-12-13T12:27:03,2026-12-13-move-before-birth-local-benefit,carousel,published,18461715451126908
 2026-12-13T19:08:50,2026-12-13-newborn-housing-supply-check,carousel,published,17884602576554333
+2026-12-14T11:47:13,2026-12-14-leave-eligibility-under-6months,carousel,error,"HTTP 500 17841465447585376/media: {""error"":{""message"":""An unknown error has occurred."",""type"":""OAuthException"",""code"":1,""fbtrace_id"":""AVlXLk9bd7a6LgLsyzscEDa""}}"
